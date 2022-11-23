@@ -4,9 +4,11 @@ que ofrece google en compracacion a una computadora. A continuacion
 compartiremos las caracteristicas de ambas platatformas:
 
 **Google cloud**
+
 2 vCPU + 4 GB memory con 10 gb de almacenamiento
 
 **laptop lenovo y733**
+
 Laptop Lenovo Legión Core i7-9750H 1TB+128GB SSD 8GB Ram 
 
 Ahora pasaremos a cada actividad con sus resultados:
